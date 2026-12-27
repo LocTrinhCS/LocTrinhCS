@@ -1,0 +1,147 @@
+<svg width="1200" height="236" viewBox="0 0 1200 236" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Trịnh Đức Lộc — Software Engineer and AI/ML Researcher">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="236" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0b131e"/>
+      <stop offset="55%" stop-color="#10202b"/>
+      <stop offset="100%" stop-color="#0d2824"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="260" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22c55e"/>
+      <stop offset="100%" stop-color="#14b8a6"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#ffffff" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+    <clipPath id="bannerClip">
+      <rect width="1200" height="236" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .edge-flow {
+      stroke-dasharray: 5 7;
+      animation: edgeDash 3.6s linear infinite;
+    }
+    @keyframes edgeDash {
+      from { stroke-dashoffset: 0; }
+      to   { stroke-dashoffset: -24; }
+    }
+    .node-pulse-a { animation: nodePulse 2.8s ease-in-out infinite; }
+    .node-pulse-b { animation: nodePulse 2.8s ease-in-out 0.9s infinite; }
+    .node-pulse-c { animation: nodePulse 2.8s ease-in-out 1.8s infinite; }
+    @keyframes nodePulse {
+      0%, 100% { opacity: 0.45; }
+      50%      { opacity: 0.95; }
+    }
+    .mini-cat-run {
+      animation: miniRun 16s linear -6s infinite;
+    }
+    @keyframes miniRun {
+      0%   { transform: translate(-48px, 0px); }
+      100% { transform: translate(1224px, 0px); }
+    }
+    .mf0 { animation: mf0 0.4s steps(1, end) infinite; }
+    .mf1 { animation: mf1 0.4s steps(1, end) infinite; opacity: 0; }
+    @keyframes mf0 { 0%, 49.9% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    @keyframes mf1 { 0%, 49.9% { opacity: 0; } 50%, 100% { opacity: 1; } }
+  </style>
+
+  <g clip-path="url(#bannerClip)">
+    <rect width="1200" height="236" rx="16" fill="url(#bg)"/>
+    <rect width="1200" height="236" rx="16" fill="url(#grid)"/>
+
+    <!-- Subtle animated spectral / agent graph motif -->
+    <g opacity="0.34" stroke="#2dd4bf" stroke-width="1.3">
+      <line x1="940" y1="52" x2="1030" y2="94" class="edge-flow"/>
+      <line x1="1030" y1="94" x2="1128" y2="60" class="edge-flow"/>
+      <line x1="1030" y1="94" x2="992" y2="162" class="edge-flow"/>
+      <line x1="992" y1="162" x2="1108" y2="148" class="edge-flow"/>
+      <line x1="1128" y1="60" x2="1108" y2="148" class="edge-flow"/>
+    </g>
+    <g fill="#34d399">
+      <circle cx="940" cy="52" r="4.2" class="node-pulse-a"/>
+      <circle cx="1030" cy="94" r="5.8" class="node-pulse-b"/>
+      <circle cx="1128" cy="60" r="4.2" class="node-pulse-c"/>
+      <circle cx="992" cy="162" r="4.6" class="node-pulse-a"/>
+      <circle cx="1108" cy="148" r="4.2" class="node-pulse-b"/>
+    </g>
+
+    <!-- Accent bar -->
+    <rect x="64" y="44" width="72" height="4" rx="2" fill="url(#accent)"/>
+
+    <!-- Main Heading -->
+    <text x="64" y="96" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="40" font-weight="700" letter-spacing="-0.8">
+      Trịnh Đức Lộc
+    </text>
+
+    <!-- Subtitle -->
+    <text x="64" y="132" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="18.5" font-weight="500">
+      Software Engineer &amp; AI/ML Researcher  ·  Computer Science @ VGU
+    </text>
+
+    <!-- Focus Pill Row -->
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600">
+      <rect x="64" y="152" width="154" height="28" rx="14" fill="#14532d" fill-opacity="0.58" stroke="#22c55e" stroke-opacity="0.45"/>
+      <text x="141" y="170" text-anchor="middle" fill="#bbf7d0">Agentic AI &amp; MCP</text>
+
+      <rect x="228" y="152" width="194" height="28" rx="14" fill="#115e59" fill-opacity="0.58" stroke="#14b8a6" stroke-opacity="0.45"/>
+      <text x="325" y="170" text-anchor="middle" fill="#99f6e4">RecSys &amp; Data Platforms</text>
+
+      <rect x="432" y="152" width="148" height="28" rx="14" fill="#1e293b" fill-opacity="0.88" stroke="#38bdf8" stroke-opacity="0.4"/>
+      <text x="506" y="170" text-anchor="middle" fill="#bae6fd">Database Engines</text>
+
+      <rect x="590" y="152" width="166" height="28" rx="14" fill="#1e293b" fill-opacity="0.88" stroke="#94a3b8" stroke-opacity="0.35"/>
+      <text x="673" y="170" text-anchor="middle" fill="#e2e8f0">Deep Learning &amp; CV</text>
+
+      <rect x="766" y="152" width="164" height="28" rx="14" fill="#1e293b" fill-opacity="0.88" stroke="#94a3b8" stroke-opacity="0.35"/>
+      <text x="848" y="170" text-anchor="middle" fill="#e2e8f0">Python · Go · Java</text>
+    </g>
+
+    <!-- Subtle bottom running rail & animated pixel cat -->
+    <line x1="0" y1="220" x2="1200" y2="220" stroke="#14b8a6" stroke-opacity="0.22" stroke-width="1"/>
+    <g transform="translate(0, 203)">
+      <g transform="translate(960, 0)" class="mini-cat-run" shape-rendering="crispEdges">
+        <!-- Frame A: Extended stride -->
+        <g class="mf0">
+          <rect x="2" y="2" width="2" height="2" fill="#fff7ed"/>
+          <rect x="4" y="4" width="2" height="4" fill="#fb923c"/>
+          <rect x="6" y="6" width="14" height="6" fill="#fb923c"/>
+          <rect x="8" y="6" width="2" height="2" fill="#c2410c"/>
+          <rect x="12" y="6" width="2" height="2" fill="#c2410c"/>
+          <rect x="18" y="6" width="2" height="4" fill="#10b981"/>
+          <rect x="20" y="8" width="2" height="2" fill="#fde047"/>
+          <rect x="18" y="0" width="2" height="2" fill="#c2410c"/>
+          <rect x="24" y="0" width="2" height="2" fill="#c2410c"/>
+          <rect x="18" y="2" width="8" height="6" fill="#fb923c"/>
+          <rect x="20" y="4" width="2" height="2" fill="#0f172a"/>
+          <rect x="24" y="4" width="2" height="2" fill="#0f172a"/>
+          <rect x="22" y="6" width="2" height="2" fill="#f472b6"/>
+          <rect x="4" y="12" width="4" height="2" fill="#fb923c"/>
+          <rect x="2" y="14" width="4" height="2" fill="#fff7ed"/>
+          <rect x="18" y="12" width="4" height="2" fill="#fb923c"/>
+          <rect x="20" y="14" width="4" height="2" fill="#fff7ed"/>
+        </g>
+        <!-- Frame B: Tucked stride -->
+        <g class="mf1">
+          <rect x="0" y="4" width="2" height="2" fill="#fff7ed"/>
+          <rect x="2" y="6" width="4" height="2" fill="#fb923c"/>
+          <rect x="6" y="5" width="14" height="6" fill="#fb923c"/>
+          <rect x="8" y="5" width="2" height="2" fill="#c2410c"/>
+          <rect x="12" y="5" width="2" height="2" fill="#c2410c"/>
+          <rect x="18" y="5" width="2" height="4" fill="#10b981"/>
+          <rect x="20" y="7" width="2" height="2" fill="#fde047"/>
+          <rect x="18" y="-1" width="2" height="2" fill="#c2410c"/>
+          <rect x="24" y="-1" width="2" height="2" fill="#c2410c"/>
+          <rect x="18" y="1" width="8" height="6" fill="#fb923c"/>
+          <rect x="20" y="3" width="2" height="2" fill="#0f172a"/>
+          <rect x="24" y="3" width="2" height="2" fill="#0f172a"/>
+          <rect x="22" y="5" width="2" height="2" fill="#f472b6"/>
+          <rect x="10" y="11" width="4" height="2" fill="#fb923c"/>
+          <rect x="10" y="13" width="4" height="2" fill="#fff7ed"/>
+          <rect x="14" y="11" width="4" height="2" fill="#fb923c"/>
+          <rect x="14" y="13" width="4" height="2" fill="#fff7ed"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
