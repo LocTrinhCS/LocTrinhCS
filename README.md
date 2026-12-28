@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Trịnh Đức Lộc — Software Engineer &amp; AI/ML Researcher" width="100%" />
+  <img src="assets/banner.svg" alt="Trịnh Đức Lộc — Senior Software Engineer &amp; AI/ML Researcher" width="100%" />
 </p>
 
 ### About Me
