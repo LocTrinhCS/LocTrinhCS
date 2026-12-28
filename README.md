@@ -4,7 +4,7 @@
 
 ### About Me
 
-I am a **Senior Software Engineer & AI/ML Researcher** studying **Computer Science** at the **Vietnamese-German University (VGU)**. My work sits at the intersection of production data/ML systems engineering and rigorous applied ML—building end-to-end recommendation platforms, agentic AI runtimes, database query execution engines, and reproducible deep learning benchmarks.
+I am a **Senior Platform Engineer & AI/ML Researcher** studying **Computer Science** at the **Vietnamese-German University (VGU)**. My work sits at the intersection of production data/ML systems engineering and rigorous applied ML—building end-to-end recommendation platforms, agentic AI runtimes, database query execution engines, and reproducible deep learning benchmarks.
 
 - **Recommendation & Data Platforms:** End-to-end real-time personalization (Two-Tower + ANN retrieval, GBDT ranking, FastAPI low-latency serving, Redis feature stores, Kafka/Flink streaming, Spark + Apache Iceberg lakehouses, Airflow, A/B testing with SRM & CUPED, and PSI/KS drift monitoring).
 - **Agentic AI Systems:** Modular developer harnesses built around **MCP (Model Context Protocol)**, `SKILL.md` conventions, guardrails, lifecycle hooks, and plugins across **Python, Go, and Java**.
